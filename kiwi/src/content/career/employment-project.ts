@@ -4,11 +4,6 @@ import type { Platform } from "./platform"
 
 export interface EmploymentProject {
   /**
-   * Logo image file name for the project.
-   */
-  image: string
-
-  /**
    * The platform the project is available on.
    */
   platform: Platform

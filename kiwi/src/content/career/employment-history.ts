@@ -9,7 +9,6 @@ export const EmploymentHistory: Employment[] = [
       "As the senior developer for the software engineering team at Contour, I lead the development of the Contour Learning Portal. I am responsible for or involved in every aspect of its development, including technical direction and architecture, implementation, infrastructure, security, design, features, QA, deployment and reliability, stakeholder management, engineering team leadership, and more.",
     projects: [
       {
-        image: "contour-icon.png",
         platform: "web",
         title: "Contour Learning Portal",
         description:
@@ -66,7 +65,6 @@ export const EmploymentHistory: Employment[] = [
       "I am the developer for AuslanSpell, having lead and developed all aspects of the app, including the design, features, UI/UX, 3D scene, animation rendering and blending, and data persistence.",
     projects: [
       {
-        image: "auslanspell-icon.png",
         platform: "mobileAndTablet",
         title: "AuslanSpell",
         description:
@@ -107,7 +105,6 @@ export const EmploymentHistory: Employment[] = [
       "As a fullstack developer at Optizmo, I practiced and contributed to all aspects of the PostLever, Access, and ZeroDual platforms, including frontend, backend, security, overall system architecture, database design, AWS infrastructure, CI/CD, and more.",
     projects: [
       {
-        image: "post-lever-icon.png",
         platform: "web",
         title: "PostLever",
         description:
@@ -163,7 +160,6 @@ export const EmploymentHistory: Employment[] = [
         gcpServices: [],
       },
       {
-        image: "access-icon.png",
         platform: "web",
         title: "Access",
         description:
@@ -217,7 +213,6 @@ export const EmploymentHistory: Employment[] = [
         gcpServices: [],
       },
       {
-        image: "zerodual-icon.png",
         platform: "web",
         title: "ZeroDual",
         description:
@@ -279,7 +274,6 @@ export const EmploymentHistory: Employment[] = [
       "As an iOS developer at Cerulean Labs, I worked on all areas of the iPad Codesign app including the UI, rendering, core application logic, application architecture, data serialisation, and more. I developed many of the app’s core features including its 3D editing tools, 2D vector editing tools, the 2D vector rendering engine, and more.",
     projects: [
       {
-        image: "codesign-icon.png",
         platform: "tablet",
         title: "Codesign",
         description:
@@ -329,7 +323,6 @@ export const EmploymentHistory: Employment[] = [
       "I was the developer for the “Beesly” iOS app, built for a paper investigating education for the visually impaired. Working with the academic team, I lead and was responsible for the development of the entire app and its feature set, including its real-time object detection, hand detection, speech recognition, speech synthesis, audio on-device recording and playback, data persistence, and the training of the custom machine learning model created for it.",
     projects: [
       {
-        image: "beesly-icon.png",
         platform: "mobileAndTablet",
         title: "Beesly",
         description:
