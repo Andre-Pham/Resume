@@ -16,7 +16,7 @@ import { TextAlignStart } from "lucide-react"
 
 export function CareerPage() {
   return (
-    <div className="w-full max-w-xl">
+    <div className="w-full max-w-2xl">
       <div className="mt-12">
         <Text variant="display" className="text-center">
           Career
@@ -26,7 +26,7 @@ export function CareerPage() {
       {EmploymentHistory.map((employment, index) => (
         <div
           key={employment.company + employment.duration}
-          className={cn("w-full max-w-xl", index === 0 ? "mt-16" : "mt-6")}
+          className={cn("w-full max-w-2xl", index === 0 ? "mt-16" : "mt-6")}
         >
           <Text variant="h3">{employment.title}</Text>
 
