@@ -10,6 +10,7 @@ export const EmploymentHistory: Employment[] = [
     projects: [
       {
         image: "contour-icon.png",
+        platform: "web",
         title: "Contour Learning Portal",
         description:
           "A student learning portal which provides access to the Contour Ecosystem including learning resources, class recordings, consultations, trial bookings, enrolments, class schedules, and more. The platform also provides role-specific portals and functionality for administrators, tutors, guardians, finance, and operations staff.",
@@ -66,6 +67,7 @@ export const EmploymentHistory: Employment[] = [
     projects: [
       {
         image: "auslanspell-icon.png",
+        platform: "mobileAndTablet",
         title: "AuslanSpell",
         description:
           "An iOS app that converts any text prompt into an animated, interactive 3D model performing the prompt in Auslan fingerspelling. Includes playback and camera controls, and various quiz modes.",
@@ -106,6 +108,7 @@ export const EmploymentHistory: Employment[] = [
     projects: [
       {
         image: "post-lever-icon.png",
+        platform: "web",
         title: "PostLever",
         description:
           "A platform used by affiliates to operate enterprise email orchestration for high-volume senders.",
@@ -161,6 +164,7 @@ export const EmploymentHistory: Employment[] = [
       },
       {
         image: "access-icon.png",
+        platform: "web",
         title: "Access",
         description:
           "A platform used by affiliates to manage and process advertiser-provided suppression lists, comply with opt-out requirements, and access analytics for their email campaigns.",
@@ -214,6 +218,7 @@ export const EmploymentHistory: Employment[] = [
       },
       {
         image: "zerodual-icon.png",
+        platform: "web",
         title: "ZeroDual",
         description:
           "A platform that enables law firms to identify and resolve dual representation issues in mass tort and multidistrict litigation (MDL) cases.",
@@ -275,6 +280,7 @@ export const EmploymentHistory: Employment[] = [
     projects: [
       {
         image: "codesign-icon.png",
+        platform: "tablet",
         title: "Codesign",
         description:
           "An iPad app for architects that bridges traditional sketching and advanced BIM workflows (i.e. you design buildings in 2D and 3D). Includes 2D sketching, 2D vector editing, 3D modelling and visualisation, building design, space planning, site planning, sun studies, compliance checks, exporting to other platforms, and more.",
@@ -324,6 +330,7 @@ export const EmploymentHistory: Employment[] = [
     projects: [
       {
         image: "beesly-icon.png",
+        platform: "mobileAndTablet",
         title: "Beesly",
         description:
           "An iOS application for audibly recognising commands and providing text-to-speech feedback based on object recognition and hand detection using the device’s camera. Interacts with a 3D printed modular insect model, “Beesly”.",

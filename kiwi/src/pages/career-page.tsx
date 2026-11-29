@@ -1,3 +1,4 @@
+import { PlatformIcon } from "@/components/platform-icon"
 import { ServicesLine } from "@/components/services-line"
 import {
   Accordion,
@@ -39,9 +40,7 @@ export function CareerPage() {
             <AccordionItem value="role">
               <AccordionTrigger>
                 <span className="flex items-center gap-3">
-                  <span className="bg-muted flex size-8 items-center justify-center rounded-sm border-2">
-                    <TextAlignStart aria-hidden="true" className="size-4" />
-                  </span>
+                  <TextAlignStart aria-hidden="true" className="size-5" />
                   About the Role
                 </span>
               </AccordionTrigger>
@@ -69,10 +68,10 @@ export function CareerPage() {
               <AccordionItem value="content">
                 <AccordionTrigger>
                   <div className="flex items-center gap-3">
-                    <img
-                      src={`/assets/${project.image}`}
-                      alt={project.image}
-                      className="bg-muted size-8 rounded-sm border-2 object-cover"
+                    <PlatformIcon
+                      platform={project.platform}
+                      aria-hidden="true"
+                      className="size-5"
                     />
                     <Text variant="inherit">{project.title}</Text>
                   </div>

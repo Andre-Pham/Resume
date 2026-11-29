@@ -1,11 +1,17 @@
 import type { AwsService } from "./aws-service"
 import type { GcpService } from "./gcp-service"
+import type { Platform } from "./platform"
 
 export interface EmploymentProject {
   /**
    * Logo image file name for the project.
    */
   image: string
+
+  /**
+   * The platform the project is available on.
+   */
+  platform: Platform
 
   /**
    * The title of the project.
