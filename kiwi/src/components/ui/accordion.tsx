@@ -17,7 +17,7 @@ function AccordionItem({
   return (
     <AccordionPrimitive.Item
       data-slot="accordion-item"
-      className={cn("overflow-hidden", className)}
+      className={className}
       {...props}
     />
   )
@@ -33,7 +33,7 @@ function AccordionTrigger({
       <AccordionPrimitive.Trigger
         data-slot="accordion-trigger"
         className={cn(
-          "group/trigger focus-visible:border-ring focus-visible:ring-ring/50 flex cursor-pointer items-center gap-2 text-left outline-none hover:underline hover:underline-offset-2 focus-visible:ring-[3px] disabled:pointer-events-none disabled:opacity-50",
+          "group/trigger flex cursor-pointer items-center gap-2 text-left hover:underline hover:underline-offset-2 disabled:pointer-events-none disabled:opacity-50",
           typographyStyles.sub2,
           className,
         )}
@@ -56,7 +56,7 @@ function AccordionContent({
     <AccordionPrimitive.Content
       data-slot="accordion-content"
       className={cn(
-        "text-muted-foreground mt-4 overflow-hidden border-l-[2px] pl-4",
+        "text-muted-foreground mt-4 border-l-[2px] pl-4",
         typographyStyles.mono1,
         className,
       )}
