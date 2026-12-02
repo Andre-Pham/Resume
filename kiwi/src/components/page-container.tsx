@@ -17,7 +17,7 @@ export function PageContainer() {
 
   return (
     <div className="bg-background min-w-max">
-      <div className="bg-background sticky top-0 z-50">
+      <header className="bg-background sticky top-0 z-50">
         <div className="bg-background/20 absolute inset-x-0 top-full h-0.5 backdrop-blur-[256px]" />
 
         <div className="mx-auto flex w-max items-center gap-8 px-8 py-6 whitespace-nowrap">
@@ -30,11 +30,17 @@ export function PageContainer() {
           <Separator orientation="vertical" className="relative z-50 min-h-6" />
 
           <div className="hidden items-center gap-6 sm:flex">
-            {NAV_ITEMS.map((item) => (
-              <Link key={item.href} to={item.href}>
-                <Text>{item.label}</Text>
-              </Link>
-            ))}
+            <nav aria-label="Main">
+              <ul className="flex items-center gap-6">
+                {NAV_ITEMS.map((item) => (
+                  <li key={item.href}>
+                    <Link to={item.href} className="block">
+                      <Text>{item.label}</Text>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
 
             <button
               type="button"
@@ -51,11 +57,11 @@ export function PageContainer() {
 
           <MobileNav items={NAV_ITEMS} className="sm:hidden" />
         </div>
-      </div>
+      </header>
 
-      <div className="flex w-0 min-w-full flex-col items-center px-8 pb-12">
+      <main className="flex w-0 min-w-full flex-col items-center px-8 pb-12">
         <Outlet />
-      </div>
+      </main>
     </div>
   )
 }

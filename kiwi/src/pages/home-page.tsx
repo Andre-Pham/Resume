@@ -5,6 +5,13 @@ import { useTheme } from "@/hooks"
 import { Moon, Sun } from "lucide-react"
 import { Link } from "react-router-dom"
 
+const NAV_ITEMS = [
+  { href: "/showcase", label: "Showcase" },
+  { href: "/career", label: "Career" },
+  { href: "/socials", label: "Socials" },
+  { href: "/education", label: "Education" },
+]
+
 export function HomePage() {
   const { toggleTheme } = useTheme()
 
@@ -12,7 +19,7 @@ export function HomePage() {
   // Do full lighthouse and accessibility check
 
   return (
-    <div className="bg-background">
+    <main className="bg-background">
       <div className="flex min-h-[80svh] flex-1 flex-col items-center p-8">
         <div className="min-h-0 flex-1" />
 
@@ -39,59 +46,40 @@ export function HomePage() {
 
           <Separator className="mt-8" />
 
-          <div className="mt-8 flex flex-wrap items-center gap-3 md:gap-4">
-            <Button
-              className="font-gitlab-mono font-semibold"
-              variant="secondary"
-              size="sm"
-              asChild
-            >
-              <Link to="/showcase">Showcase</Link>
-            </Button>
+          <nav aria-label="Main" className="mt-8">
+            <ul className="flex flex-wrap items-center gap-3 md:gap-4">
+              {NAV_ITEMS.map((item) => (
+                <li key={item.href}>
+                  <Button
+                    className="font-gitlab-mono font-semibold"
+                    variant="secondary"
+                    size="sm"
+                    asChild
+                  >
+                    <Link to={item.href}>{item.label}</Link>
+                  </Button>
+                </li>
+              ))}
 
-            <Button
-              className="font-gitlab-mono font-semibold"
-              variant="secondary"
-              size="sm"
-              asChild
-            >
-              <Link to="/career">Career</Link>
-            </Button>
-
-            <Button
-              className="font-gitlab-mono font-semibold"
-              variant="secondary"
-              size="sm"
-              asChild
-            >
-              <Link to="/socials">Socials</Link>
-            </Button>
-
-            <Button
-              className="font-gitlab-mono font-semibold"
-              variant="secondary"
-              size="sm"
-              asChild
-            >
-              <Link to="/education">Education</Link>
-            </Button>
-
-            <Button
-              variant="secondary"
-              size="sm"
-              onClick={toggleTheme}
-              aria-label="Toggle light/dark mode"
-            >
-              <Sun className="dark:hidden" aria-hidden="true" />
-              <Moon className="hidden dark:block" aria-hidden="true" />
-            </Button>
-          </div>
+              <li>
+                <Button
+                  variant="secondary"
+                  size="sm"
+                  onClick={toggleTheme}
+                  aria-label="Toggle light/dark mode"
+                >
+                  <Sun className="dark:hidden" aria-hidden="true" />
+                  <Moon className="hidden dark:block" aria-hidden="true" />
+                </Button>
+              </li>
+            </ul>
+          </nav>
         </div>
 
         <div className="h-12" />
 
         <div className="min-h-0 flex-1" />
       </div>
-    </div>
+    </main>
   )
 }
