@@ -40,7 +40,7 @@ export function CareerPage() {
             <AccordionItem value="role">
               <AccordionTrigger>
                 <span className="flex items-center gap-3">
-                  <TextAlignStart aria-hidden="true" className="size-5" />
+                  <TextAlignStart aria-hidden="true" className="size-4.5" />
                   About the Role
                 </span>
               </AccordionTrigger>
@@ -71,7 +71,7 @@ export function CareerPage() {
                     <PlatformIcon
                       platform={project.platform}
                       aria-hidden="true"
-                      className="size-5"
+                      className="size-4.5"
                     />
                     <Text variant="inherit">{project.title}</Text>
                   </div>
